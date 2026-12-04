@@ -1,6 +1,6 @@
 {
   "name": "sniplockr",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "A code snippet manager for organizing and managing your code snippets locally in your browser. Built with React and TypeScript.",
   "type": "module",
   "repository": {
